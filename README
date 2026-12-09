@@ -1,1 +1,7 @@
-N/A
+Terminal programs (code only)
+
+Download the newest zip: FormlauncherApps-latest.zip
+Older versions are kept as FormlauncherApps-<version>.zip, each with a .sha256 file holding its fingerprint.
+LATEST.txt says which version "latest" is and its fingerprint.
+
+The zips contain only programs and pages. No plant data, passwords or keys.
