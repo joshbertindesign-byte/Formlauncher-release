@@ -1,3 +1,3 @@
-version 0.1.35
-sha256  61ca7d3e902e96cb64e45c1c01203d243a86c0611b50db73b4eec49f60884feb
+version 0.1.36
+sha256  4f083ff270ac2459100fc20f4554dae166d2fd2153be0203e2b2f514d8ec79aa
 latest  FormlauncherApps-latest.zip
